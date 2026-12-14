@@ -65,10 +65,11 @@
 
 <div align="center">
 
+<!-- github-readme-stats 公共实例限流中，恢复后取消注释
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=TiantianYeTTY&show_icons=true&hide_border=true&bg_color=00000000&title_color=0078D7&icon_color=0078D7&include_all_commits=true&count_private=true" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TiantianYeTTY&layout=compact&hide_border=true&bg_color=00000000&title_color=0078D7" alt="top langs"/>
-
-<img height="180" src="https://streak-stats.demolab.com?user=TiantianYeTTY&hide_border=true&background=FFFFFF00&ring=0078D7&fire=FF8C00&currStreakLabel=0078D7&sideLabels=6E7681&dates=8B949E" alt="streak"/>
+-->
+<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TiantianYeTTY&layout=compact&hide_border=true&bg_color=00000000&title_color=0078D7" alt="top langs"/>
+<img height="185" src="https://streak-stats.demolab.com?user=TiantianYeTTY&hide_border=true&background=FFFFFF00&ring=0078D7&fire=FF8C00&currStreakLabel=0078D7&sideLabels=6E7681&dates=8B949E" alt="streak"/>
 
 </div>
 

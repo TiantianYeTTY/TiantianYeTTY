@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D7,50:3E9FE6,100:9FDBFF&height=210&section=header&text=TIANTIANYE&fontSize=56&fontColor=ffffff&desc=Swift%20Developer%20%C2%B7%20Math%20Educator&descSize=18&descAlignY=70&animation=fadeIn" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D7,50:3E9FE6,100:9FDBFF&height=270&section=header&text=TIANTIANYE&fontSize=58&fontColor=ffffff&desc=Swift%20Developer%20%C2%B7%20Math%20Educator&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="header"/>
 
 <div align="center">
 
@@ -92,6 +92,8 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"/>
   <img src="assets/snake-light.svg" alt="contribution snake" width="100%"/>
 </picture>
+
+<p align="center"><sub>🐍 一条贪吃蛇正在爬过我的贡献格子，每路过一格就把它「吃掉」—— 格子越多，说明写得越勤</sub></p>
 </div>
 
 <div align="center">

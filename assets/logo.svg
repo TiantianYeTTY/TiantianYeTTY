@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <style>
+    .bg-hex { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .bg-hex { fill: #0d1117; }
+    }
+  </style>
+  <!-- 六边形底座（pointy-top） -->
+  <polygon class="bg-hex" points="120,14 207.2,67 207.2,173 120,226 32.8,173 32.8,67"
+           fill="none" stroke="#0078D7" stroke-width="11" stroke-linejoin="round"/>
+  <!-- 倒奔驰三叉：中心连向 90° / 210° / 330° -->
+  <g stroke="#0078D7" stroke-width="14" stroke-linecap="round">
+    <line x1="120" y1="120" x2="120" y2="62"/>
+    <line x1="120" y1="120" x2="69.8" y2="149"/>
+    <line x1="120" y1="120" x2="170.2" y2="149"/>
+  </g>
+  <circle cx="120" cy="120" r="17" fill="#0078D7"/>
+  <circle cx="120" cy="62" r="14" fill="#0078D7"/>
+  <circle cx="69.8" cy="149" r="14" fill="#0078D7"/>
+  <circle cx="170.2" cy="149" r="14" fill="#0078D7"/>
+</svg>

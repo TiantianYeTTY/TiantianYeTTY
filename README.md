@@ -18,7 +18,7 @@
 
 ## 🧭 关于我
 
-- 🔭 **Apple 全平台独立开发者** —— iOS / iPadOS / macOS / visionOS / watchOS，Swift + SwiftUI 原生
+- 🔭 **独立开发者** —— 从产品定义、Swift 原生开发到图标设计与上架运营，全流程一个人搞定
 - 📐 **初中数学教育者** —— 把「投影与视图」这类抽象概念做成看得见、转得动的 3D 教具
 - 📱 **App Store 在架作品 5 款** —— 全部 Swift 原生打造，覆盖 iOS / iPadOS / macOS / visionOS / watchOS 五大平台
 - 🧰 **开源数学教学工具链** —— 试卷下载 → 教学 PPT → 考点报告 → 实验报告，一条龙

@@ -6,7 +6,7 @@
 
 # 天天耶 TTY · TiantianYe
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=30&duration=3000&pause=1200&color=0078D7&center=true&vCenter=true&width=760&height=62&lines=%E7%94%A8%20Swift%20%E6%89%93%E9%80%A0%E5%A5%BD%E7%94%A8%E7%9A%84%E6%95%99%E8%82%B2%20App;%E6%8A%8A%E6%95%B0%E5%AD%A6%E8%AF%BE%E5%8F%98%E5%BE%97%E7%9C%8B%E5%BE%97%E8%A7%81%E3%80%81%E6%91%B8%E5%BE%97%E7%9D%80;%E5%AE%8C%E5%85%A8%E7%A6%BB%E7%BA%BF%20%C2%B7%20%E9%9A%90%E7%A7%81%E4%BC%98%E5%85%88" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=26&duration=3000&pause=1200&color=0078D7&center=true&vCenter=true&width=480&height=56&lines=%E7%94%A8%20Swift%20%E6%89%93%E9%80%A0%E5%A5%BD%E7%94%A8%E7%9A%84%E6%95%99%E8%82%B2%20App;%E6%8A%8A%E6%95%B0%E5%AD%A6%E8%AF%BE%E5%8F%98%E5%BE%97%E7%9C%8B%E5%BE%97%E8%A7%81%E3%80%81%E6%91%B8%E5%BE%97%E7%9D%80" alt="typing"/>
 
 <a href="https://github.com/TiantianYeTTY">
   <img src="https://komarev.com/ghpvc/?username=TiantianYeTTY&color=0078D7&style=for-the-badge&label=%E8%AE%BF%E5%AE%A2" alt="访客计数"/>
